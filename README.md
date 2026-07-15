@@ -10,8 +10,6 @@
 さらに `LeaveOneGroupOut` で 18 実験を 1 つずつ伏せると、当たりは実験によって 0 〜 1 まで
 乱高下します。モデルが「摩耗」よりも「どの実験か」を手がかりにしている様子が見えてきます。
 
-解説記事: （Zenn の記事 URL をここに）
-
 ## データについて（同梱していません）
 
 使用データは University of Michigan SMART Lab の "CNC Mill Tool Wear"（2018）です。
